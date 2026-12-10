@@ -1,5 +1,5 @@
-[aguslr/docker-timelimit-server][1]
-===================================
+[podapod/timelimit-server][1]
+=============================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/timelimit-server)](https://hub.docker.com/r/aguslr/timelimit-server) [![image-size](https://img.shields.io/docker/image-size/aguslr/timelimit-server/latest)](https://hub.docker.com/r/aguslr/timelimit-server)
 
@@ -33,15 +33,15 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-timelimit-server.git
+       git clone https://github.com/podapod/timelimit-server.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-timelimit-server && docker-compose up --build -d
+       cd timelimit-server && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-timelimit-server
+[1]: https://github.com/podapod/timelimit-server
 [2]: https://codeberg.org/timelimit/timelimit-server
 [3]: https://codeberg.org/timelimit/timelimit-android
 [4]: https://codeberg.org/timelimit/timelimit-server/src/branch/master/docs/usage/docker.md
